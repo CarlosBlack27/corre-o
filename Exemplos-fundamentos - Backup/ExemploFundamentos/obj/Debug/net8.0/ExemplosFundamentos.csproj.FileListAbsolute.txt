@@ -1,0 +1,5 @@
+C:\Users\PC-Carlos-Arquivos\projetos\Exemplos-fundamentos - Backup\ExemploFundamentos\obj\Debug\net8.0\ExemplosFundamentos.csproj.AssemblyReference.cache
+C:\Users\PC-Carlos-Arquivos\projetos\Exemplos-fundamentos - Backup\ExemploFundamentos\obj\Debug\net8.0\ExemplosFundamentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-Carlos-Arquivos\projetos\Exemplos-fundamentos - Backup\ExemploFundamentos\obj\Debug\net8.0\ExemplosFundamentos.AssemblyInfoInputs.cache
+C:\Users\PC-Carlos-Arquivos\projetos\Exemplos-fundamentos - Backup\ExemploFundamentos\obj\Debug\net8.0\ExemplosFundamentos.AssemblyInfo.cs
+C:\Users\PC-Carlos-Arquivos\projetos\Exemplos-fundamentos - Backup\ExemploFundamentos\obj\Debug\net8.0\ExemplosFundamentos.csproj.CoreCompileInputs.cache
